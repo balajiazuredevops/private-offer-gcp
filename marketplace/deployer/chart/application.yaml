@@ -1,0 +1,12 @@
+apiVersion: app.k8s.io/v1beta1
+kind: Application
+metadata:
+  name: nginx-marketplace-app
+spec:
+  descriptor:
+    type: nginx
+    version: "1.0"
+    description: "NGINX Marketplace Application"
+  selector:
+    matchLabels:
+      app: nginx-app
