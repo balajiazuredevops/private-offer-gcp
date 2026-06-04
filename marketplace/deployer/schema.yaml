@@ -1,0 +1,9 @@
+applicationApiVersion: v1beta1
+
+properties:
+  namespace:
+    type: string
+    default: default
+
+required:
+- namespace
